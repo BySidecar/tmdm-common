@@ -29,7 +29,7 @@
         <logging.version>2.19.0</logging.version>
         <slf4j.version>1.7.36</slf4j.version>
         <cxf.version>3.5.5</cxf.version>
-        <spring.version>5.3.31</spring.version>
+        <spring.version>7.0.9</spring.version>
         <spring.security.version>5.8.8</spring.security.version>
         <spring.boot.version>2.7.18</spring.boot.version>
         <powermock.version>1.7.4</powermock.version>
